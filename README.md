@@ -1,4 +1,4 @@
-# live-replay-transcribe-summary
+# wechat-video-download
 
 一个面向 AI Coding / Agent 客户端（Antigravity、Codex、Claude Code、WorkBuddy 等）的 **Agent Skill**：将企业微信直播回放、视频号直播回放或已有本地长直播录屏，按标准化 SOP 处理为 4 份可回溯交付物。
 
@@ -24,7 +24,7 @@
 ## 目录结构
 
 ```text
-skills/live-replay-transcribe-summary/
+skills/wechat-video-download/
 ├── SKILL.md                             # Skill 主入口：分流路由、硬约束、公共流水线与验收清单
 ├── agents/
 │   └── openai.yaml                      # UI 展示元数据与调用策略
@@ -41,16 +41,16 @@ skills/live-replay-transcribe-summary/
 ### 方式一：使用 `skills` CLI 一键安装（推荐）
 
 ```bash
-npx skills add ken-zy/live-replay-transcribe-summary
+npx skills add ken-zy/wechat-video-download
 ```
 
 ### 方式二：手动复制到客户端 Skill 目录
 
-将本仓库中的 `skills/live-replay-transcribe-summary/` 复制到对应目录即可：
+将本仓库中的 `skills/wechat-video-download/` 复制到对应目录即可：
 
-- **项目级（Antigravity / Codex / 多客户端通用）**：`<your-repo>/.agents/skills/live-replay-transcribe-summary`
-- **Codex 全局**：`~/.codex/skills/live-replay-transcribe-summary`
-- **Claude Code**：`<your-repo>/.claude/skills/live-replay-transcribe-summary` 或 `~/.claude/skills/live-replay-transcribe-summary`
+- **项目级（Antigravity / Codex / 多客户端通用）**：`<your-repo>/.agents/skills/wechat-video-download`
+- **Codex 全局**：`~/.codex/skills/wechat-video-download`
+- **Claude Code**：`<your-repo>/.claude/skills/wechat-video-download` 或 `~/.claude/skills/wechat-video-download`
 
 ## 环境与依赖
 
@@ -66,16 +66,16 @@ npx skills add ken-zy/live-replay-transcribe-summary
 
 ## 使用示例
 
-安装后在对话中直接触发，或显式调用 `$live-replay-transcribe-summary`：
+安装后在对话中直接触发，或显式调用 `$wechat-video-download`：
 
 ```text
-使用 $live-replay-transcribe-summary 处理这段企业微信直播回放口令，保存视频、生成 SRT 字幕、分节文字稿和结构化总结。
+使用 $wechat-video-download 处理这段企业微信直播回放口令，保存视频、生成 SRT 字幕、分节文字稿和结构化总结。
 ```
 
 也可直接单独运行合并校验脚本：
 
 ```bash
-python3 skills/live-replay-transcribe-summary/scripts/merge_transcript.py \
+python3 skills/wechat-video-download/scripts/merge_transcript.py \
   --parts-dir ./transcripts \
   --pattern "part_*.txt" \
   --chunk-seconds 600 \

@@ -1,7 +1,7 @@
 interface:
   display_name: "直播回放下载转写总结"
   short_description: "下载企业微信或视频号直播回放，分段转写字幕与文字稿并生成结构化总结"
-  default_prompt: "使用 $live-replay-transcribe-summary 处理这段直播回放，按 SOP 交付视频、SRT 字幕、分节文字稿和结构化总结。"
+  default_prompt: "使用 $wechat-video-download 处理这段直播回放，按 SOP 交付视频、SRT 字幕、分节文字稿和结构化总结。"
 
 policy:
   allow_implicit_invocation: true

@@ -1,9 +1,9 @@
 ---
-name: live-replay-transcribe-summary
+name: wechat-video-download
 description: 下载企业微信直播回放（分享口令）、视频号直播回放（sph 短链）或处理已有本地直播录屏 mp4，完成抽音轨切段、逐段语音转写、时间戳偏移合并、专名校正与结构化总结交付。当用户提供企业微信直播口令、视频号短链或长直播录屏，要求保存视频、生成 SRT 字幕、分节文字稿和结构化总结文档时使用。不用于普通短视频剪辑、纯字幕翻译或无音视频源的纯文本总结。
 ---
 
-# Live Replay Transcribe & Summary
+# WeChat Video Download & Transcribe Summary
 
 将直播回放从分享线索或本地视频完整处理为 4 份可回溯交付物：
 
